@@ -1,0 +1,71 @@
+[
+    {
+        "id": "~01abc123def456789",
+        "title": "Build AI-Powered Customer Support Automation System",
+        "description": "We're looking for an experienced developer to build an AI-powered customer support automation system using Claude API or GPT-4. The system should:\n\n1. Automatically categorize incoming support tickets\n2. Generate draft responses using LLM\n3. Route complex queries to human agents\n4. Track resolution metrics\n\nIdeal candidate has:\n- Experience with Claude API or OpenAI API\n- Python expertise\n- Knowledge of n8n, Zapier, or Make\n- Previous customer support automation projects\n\nBudget: $500-$1000 for MVP\nTimeline: 2-3 weeks",
+        "budget": "$500-$1000",
+        "experience_level": "intermediate",
+        "skills": [
+            "Python",
+            "AI",
+            "Automation",
+            "Claude API",
+            "Customer Support"
+        ],
+        "category": "AI Services",
+        "client_country": "United States",
+        "client_spent": 5000,
+        "client_hires": 12,
+        "client_payment_verified": true,
+        "connects_required": 16,
+        "url": "https://www.upwork.com/jobs/~01abc123def456789",
+        "apply_url": "https://www.upwork.com/nx/proposals/job/~01abc123def456789/apply/",
+        "posted_date": "2025-11-29"
+    },
+    {
+        "id": "~02xyz789ghi012345",
+        "title": "Automate Data Entry Workflow with AI",
+        "description": "Need someone to automate our manual data entry process using AI and automation tools. Currently spending 10+ hours/week on this.\n\nRequirements:\n- Extract data from PDFs and emails\n- Validate and clean data using AI\n- Push to Google Sheets automatically\n- Set up error handling and notifications\n\nMust have:\n- Experience with document parsing\n- Python or JavaScript\n- API integration skills\n- Portfolio of similar projects\n\nBudget: $800-$1500\nUrgent - need to start ASAP",
+        "budget": "$800-$1500",
+        "experience_level": "expert",
+        "skills": [
+            "Python",
+            "Automation",
+            "Data Entry",
+            "API Integration",
+            "Google Sheets"
+        ],
+        "category": "Automation",
+        "client_country": "Canada",
+        "client_spent": 15000,
+        "client_hires": 25,
+        "client_payment_verified": true,
+        "connects_required": 16,
+        "url": "https://www.upwork.com/jobs/~02xyz789ghi012345",
+        "apply_url": "https://www.upwork.com/nx/proposals/job/~02xyz789ghi012345/apply/",
+        "posted_date": "2025-11-29"
+    },
+    {
+        "id": "~03mno456pqr789012",
+        "title": "LLM Integration for Content Generation Platform",
+        "description": "Building a content generation platform and need help integrating Claude or GPT-4 API.\n\nProject scope:\n- Set up Claude API integration\n- Build prompt templates for different content types\n- Implement rate limiting and error handling\n- Create simple UI for content generation\n- Deploy to production\n\nLooking for:\n- Strong API integration experience\n- Understanding of LLM best practices\n- React or Vue.js for frontend\n- AWS or similar cloud platform experience\n\nBudget: $1200-$2000\nTimeline: 3-4 weeks",
+        "budget": "$1200-$2000",
+        "experience_level": "expert",
+        "skills": [
+            "Claude API",
+            "LLM",
+            "API Integration",
+            "React",
+            "AWS"
+        ],
+        "category": "AI Services",
+        "client_country": "United Kingdom",
+        "client_spent": 8000,
+        "client_hires": 18,
+        "client_payment_verified": true,
+        "connects_required": 16,
+        "url": "https://www.upwork.com/jobs/~03mno456pqr789012",
+        "apply_url": "https://www.upwork.com/nx/proposals/job/~03mno456pqr789012/apply/",
+        "posted_date": "2025-11-29"
+    }
+]
